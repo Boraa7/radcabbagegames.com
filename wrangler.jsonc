@@ -1,0 +1,12 @@
+{
+  // Deploys this folder as static assets to the existing Cloudflare Worker
+  "name": "old-morning-9f89",
+  "compatibility_date": "2026-11-30",
+  "assets": {
+    "directory": "./"
+  },
+  "routes": [
+    { "pattern": "radcabbagegames.com", "custom_domain": true },
+    { "pattern": "www.radcabbagegames.com", "custom_domain": true }
+  ]
+}
